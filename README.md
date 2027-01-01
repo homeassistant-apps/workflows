@@ -53,7 +53,7 @@ our [GitHub Repository][repository].
 
 MIT License
 
-Copyright (c) 2021-2025 [homeassistant-apps][github-org]
+Copyright (c) 2021-2027 [homeassistant-apps][github-org]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -80,6 +80,6 @@ SOFTWARE.
 [github-actions]: https://github.com/homeassistant-apps/workflows/actions/workflows/workflows-ci.yaml
 [issue]: https://github.com/homeassistant-apps/workflows/issues
 [license-shield]: https://img.shields.io/github/license/homeassistant-apps/workflows.svg
-[maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
+[maintenance-shield]: https://img.shields.io/maintenance/yes/2027.svg
 [repository]: https://github.com/homeassistant-apps/repository
 [github-org]: https://github.com/homeassistant-apps
